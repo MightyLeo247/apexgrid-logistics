@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Logistics | Global Freight Solutions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header id="main-header">
+    <div class="container nav-wrapper">
+        <a href="#" class="brand-logo">ApexGrid<span class="dot">.</span></a>
+        
+        <nav class="desktop-nav">
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tracking">Track</a></li>
+                <li><a href="#calculator">Calculator</a></li>
+            </ul>
+        </nav>
+
+         <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        
+        <a href="#contact" class="btn-primary">Get a Quote</a>
+    </div>
+</header>
+
+
+    <a href="#" class="brand-logo">
+    <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+        <polyline points="2 8.5 12 15.5 22 8.5"></polyline>
+        <polyline points="12 22 12 15.5"></polyline>
+    </svg>
+    ApexGrid<span class="dot">.</span>
+</a>
+
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Move Your World, <br><span class="highlight">Without Limits.</span></h1>
+        <p>From local dispatch to global freight, we deliver precision, speed, and absolute reliability.</p>
+        
+        <div class="tracking-box">
+            <form id="tracking-form" onsubmit="event.preventDefault();">
+                <input type="text" id="tracking-number" placeholder="Enter your tracking number (e.g., APX-123456)" required>
+                <button type="submit" class="btn-primary">Track</button>
+            </form>
+            <p class="tracking-status" id="tracking-status"></p>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="services section-padding">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Core Operations</h2>
+            <p>Scalable logistics tailored to your distance and delivery requirements.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-image-wrapper">
+                    <img src="./assets/images/service-metro.jpg.jpg" alt="MetroSwift Last Mile Delivery" class="service-image">
+                </div>
+                <div class="card-content">
+                    <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                    <h3>MetroSwift Dispatch</h3>
+                    <p>Agile, last-mile delivery within the state. Optimized for dense urban traffic and same-day parcel drop-offs.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-image-wrapper">
+                    <img src="./assets/images/service-nigeria.jpg.JPG" alt="Nationwide Haulage Trucks" class="service-image">
+                </div>
+                <div class="card-content">
+                    <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                        <polyline points="2 8.5 12 15.5 22 8.5"></polyline>
+                        <polyline points="12 22 12 15.5"></polyline>
+                    </svg>
+                    <h3>Nationwide Transit</h3>
+                    <p>Heavy-duty haulage and freight forwarding across all 36 states. Secure, trackable, and built for scale.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-image-wrapper">
+                    <img src="./assets/images/service-global.jpg.jpg" alt="Global Air Cargo" class="service-image">
+                </div>
+                <div class="card-content">
+                    <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <h3>Global Reach Freight</h3>
+                    <p>International air and ocean freight. We handle customs clearance, container shipping, and border logistics.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="calculator" class="calculator-section section-padding">
+    <div class="container">
+        <div class="calculator-wrapper">
+            <div class="calculator-content">
+                <h2>Get an Instant Quote</h2>
+                <p>Estimate your shipping costs in seconds. Enter your cargo details below to see our transparent pricing.</p>
+            </div>
+            
+            <div class="calculator-card">
+                <form id="quote-form">
+                    <div class="form-group">
+                        <label for="service-tier">Service Level</label>
+                        <select id="service-tier" required>
+                            <option value="1.5">MetroSwift (State-wide)</option>
+                            <option value="3.0">Nationwide Transit (Inter-state)</option>
+                            <option value="12.5">Global Reach (International)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="weight">Total Weight (kg)</label>
+                            <input type="number" id="weight" min="1" placeholder="e.g., 50" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="distance">Estimated Distance (km)</label>
+                            <input type="number" id="distance" min="1" placeholder="e.g., 120" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-full">Calculate Cost</button>
+                </form>
+
+                <div id="quote-result" class="quote-result">
+                    <span>Estimated Cost:</span>
+                    <h3 id="quote-price">$0.00</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="metrics section-padding">
+    <div class="container">
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h2 class="counter" data-target="15000">0</h2>
+                <p>Deliveries Completed</p>
+            </div>
+            <div class="metric-card">
+                <h2 class="counter" data-target="36">0</h2>
+                <p>States Covered</p>
+            </div>
+            <div class="metric-card">
+                <h2 class="counter" data-target="120">0</h2>
+                <p>Global Partners</p>
+            </div>
+            <div class="metric-card">
+                <h2 class="counter" data-target="99">0</h2>
+                <p>Client Satisfaction (%)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <h2>ApexGrid<span class="dot">.</span></h2>
+            <p>Moving your world without limits. Precision logistics tailored for scale.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 MightyLeo. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>
